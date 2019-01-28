@@ -7,3 +7,9 @@
 ## nimble packages
 * in source code for a package `foo`, use relative paths, eg `import "."/bar` instead of `import foo/bar`, so that it all works even in case of multiple versions of `foo` are installed
   * in tests, not sure TODO
+
+## testing
+* testing a naked config:
+```
+XDG_CONFIG_HOME=$HOME/config_alt_XDG_CONFIG_HOME3/ NIMBLE_DIR=$HOME/.nimble_fake5 nimble test
+```
