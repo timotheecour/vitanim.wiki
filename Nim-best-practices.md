@@ -13,3 +13,7 @@
 ```
 XDG_CONFIG_HOME=$HOME/config_alt_XDG_CONFIG_HOME3/ NIMBLE_DIR=$HOME/.nimble_fake5 nimble test
 ```
+
+
+## backward compatibility
+* `when (NimMajor, NimMinor, NimPatch) < (0, 19, 9):``
