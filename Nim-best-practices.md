@@ -7,6 +7,8 @@
 ## nimble packages
 * in source code for a package `foo`, use relative paths, eg `import "."/bar` instead of `import foo/bar`, so that it all works even in case of multiple versions of `foo` are installed
   * in tests, not sure TODO
+* sub-package eg: `nimble install -y "http://github.com/genotrance/nimtreesitter?subdir=treesitter"`
+* `foreignDep "libssl-dev"`
 
 ## testing
 * testing a naked config:
