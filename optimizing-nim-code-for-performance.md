@@ -1,5 +1,7 @@
 ## template vs inline performance
 * see https://github.com/nim-lang/Nim/pull/13536#issuecomment-594231970
+inline procs WILL be noticably slower than templates in debug builds (or anything with --stacktrace) unless #13582 is merged and user passes the --stacktrace:noinline this enables
+in debug builds (even with --stacktrace:off and regardless of #13582) I've observed that templates will be a little bit faster than inline proc, but same speed with danger builds (and maybe -d:release, haven't checked); however IMO codegen can be improved to make inline proc and template same speed even for debug build by removing redundant assignment incurred by inline proc (with --stacktrace:noinline or --stacktrace:off)
 
 ## inline semantics
 * see https://github.com/nim-lang/RFCs/issues/198
