@@ -14,3 +14,9 @@ in debug builds (even with --stacktrace:off and regardless of #13582) I've obser
 * [10X faster toUpperAsciiInPlace using general optimization trick for conditional array writes by timotheecour · Pull Request #54 · timotheecour/Nim : 10X faster toUpperAsciiInPlace using general optimization trick for conditional array writes by timotheecour · Pull Request #54 · timotheecour/Nim](https://github.com/timotheecour/Nim/pull/54)
 * [2X-5X faster integer multiplication · Issue #199 · nim-lang/RFCs : 2X-5X faster integer multiplication · Issue #199 · nim-lang/RFCs](https://github.com/nim-lang/RFCs/issues/199)
 
+* https://github.com/nim-lang/Nim/pull/13610#discussion_r390667514
+> `const t = "abcdefghijklmnopqrstuvwxyz".indent(65).cstring`
+> Microbenchmarks are misleading, in reality you can also have I-cache problems and then you appreciate not everything was "optimized" by 8 times loop unrolling with SSE instructions and 1KB lookup tables.
+
+
+
