@@ -20,3 +20,5 @@ in debug builds (even with --stacktrace:off and regardless of #13582) I've obser
 
 
 
+## strlen(s) < 5 => strnlen(s, 5) < 5
+https://lists.llvm.org/pipermail/llvm-dev/2016-February/095032.html
