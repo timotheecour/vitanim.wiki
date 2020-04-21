@@ -1,1 +1,2 @@
 * useNodeIds
+* nimVMDebug (VM)
