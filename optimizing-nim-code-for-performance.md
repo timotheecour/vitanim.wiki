@@ -22,3 +22,5 @@ in debug builds (even with --stacktrace:off and regardless of #13582) I've obser
 
 ## strlen(s) < 5 => strnlen(s, 5) < 5
 https://lists.llvm.org/pipermail/llvm-dev/2016-February/095032.html
+
+## see what generated profile reports in [The whole options module should be inline by mratsim · Pull Request #14417 · nim-lang/Nim](https://github.com/nim-lang/Nim/pull/14417)
