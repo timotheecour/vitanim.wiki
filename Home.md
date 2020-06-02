@@ -5,6 +5,7 @@
 * [nim-lang/fusion: Fusion is for now an idea about how to grow Nim's ecosystem without the pain points of more traditional approaches.](https://github.com/nim-lang/fusion)
 * [People · nim-lang](https://github.com/orgs/nim-lang/people)
 * [nim-lang](https://github.com/nim-lang)
+* [Issues · nim-lang/compilerdev](https://github.com/nim-lang/compilerdev/issues/)
 
 ## packages
 * https://github.com/FedericoCeratto/nim-package-directory
