@@ -10,6 +10,12 @@
 * sub-package eg: `nimble install -y "http://github.com/genotrance/nimtreesitter?subdir=treesitter"`
 * `foreignDep "libssl-dev"`
 
+```
+task test, "test":
+  exec "nim c examples/x11ex.nim"
+  exec "nim r foo/bar"
+```
+
 ## testing
 * testing a naked config:
 ```
