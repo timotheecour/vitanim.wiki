@@ -11,9 +11,13 @@
 * `foreignDep "libssl-dev"`
 
 ```
+template echoRun(cmd) =
+  echo astToStr(cmd)
+  cmd
+
 task test, "test":
-  exec "nim c examples/x11ex.nim"
-  exec "nim r foo/bar"
+  # for lack of something better; this will be used in important_packages
+  echoRun exec "nim doc src/std_vector.nim"
 ```
 
 ## testing
