@@ -1,0 +1,1 @@
+* [Add devel to CI by 0atman · Pull Request #99 · inim-repl/INim](https://github.com/inim-repl/INim/pull/99)
