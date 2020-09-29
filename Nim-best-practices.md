@@ -8,6 +8,7 @@
 * in source code for a package `foo`, use relative paths, eg `import "."/bar` instead of `import foo/bar`, so that it all works even in case of multiple versions of `foo` are installed
   * in tests, not sure TODO
 * sub-package eg: `nimble install -y "http://github.com/genotrance/nimtreesitter?subdir=treesitter"`
+* from PR in progress: `nimble install https://github.com/timotheecour/dnsclient.nim@#pr_fix_3`
 * `foreignDep "libssl-dev"`
 
 ```
