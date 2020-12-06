@@ -3,6 +3,7 @@
 * use procs (possibly that run at CT) instead of macros whenever possible (as rule of thumb, whenever inputs are not `untyped`)
 * no global variables (or if really needed, only 1 that encapsulates all)
 * generated outputs all go somewhere under a single gitignored dir
+* see https://nim-lang.github.io/Nim/contributing.html#best-practices
 
 ## nimble packages
 * in source code for a package `foo`, use relative paths, eg `import "."/bar` instead of `import foo/bar`, so that it all works even in case of multiple versions of `foo` are installed
