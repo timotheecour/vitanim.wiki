@@ -7,6 +7,7 @@
 * [People · nim-lang](https://github.com/orgs/nim-lang/people)
 * [nim-lang](https://github.com/nim-lang)
 * [Issues · nim-lang/compilerdev](https://github.com/nim-lang/compilerdev/issues/)
+* https://github.com/nim-compiler-dev/nimlint
 
 ## packages
 * https://github.com/FedericoCeratto/nim-package-directory
